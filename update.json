@@ -1,17 +1,17 @@
 {
-    "version":  "3.2.4",
+    "version":  "3.2.5",
     "mandatory":  false,
-    "fileName":  "MD AUTO v3.2.4.exe",
-    "downloadUrl":  "https://github.com/Namhi86/md-auto-fb-releases/releases/download/v3.2.4/MD-AUTO-v3.2.4.exe",
-    "sha256":  "4e1fa3de7c7382da63afd43551826699aed993365381c393a7afa5b6da40a053",
-    "sha512":  "/gpTPq1+LX6dmJXcAN0TVtqa/0p0ipuZ2xgfP1Zc80X6QTCRND3XcffQ7pgNjP1a15MjtKBRR+MVpktJMcZ3dg==",
-    "size":  93688903,
-    "releaseDate":  "2026-11-28T15:25:27Z",
+    "fileName":  "MD AUTO v3.2.5.exe",
+    "downloadUrl":  "https://github.com/Namhi86/md-auto-fb-releases/releases/download/v3.2.5/MD-AUTO-v3.2.5.exe",
+    "sha256":  "1bfc40d6d124d3ce08021263181176fd3e500c805c227ad43dd6865fa3cd3ffc",
+    "sha512":  "E7pdkEIsTdPJP8JH2nYidE5HpAJPwoH9X1Ixt7Nxqo8nFR0pd/RHe/7ToPh8cuorogfxnSsg8BVUtWbp0ftOqQ==",
+    "size":  93690220,
+    "releaseDate":  "2026-11-29T10:35:21Z",
     "channel":  "stable",
     "changelog":  [
-                      "Sửa lỗi giãn cách bị phình lên 8-10 tiếng/bài do cộng gộp khung nghỉ đêm 23h-05h khiến bài tràn sang ngày hôm sau",
-                      "Đảm bảo toàn bộ hàm khóa giãn cách sau khi đăng và trải đều bài quá hạn luôn tôn trọng tuyệt đối cài đặt Nghỉ đêm (giờ VN UTC+7)",
-                      "Tự động phát hiện và gom gọn an toàn các bài đang chờ bị phình giãn cách hoặc rơi vào khung đêm khi khởi động bản mới",
-                      "Bảo toàn 100% dữ liệu Fanpage, Lịch sử đăng, bài hoãn chống spam (SLOWMODE/DAILY_CAP), Token, Proxy và Bản quyền"
+                      "Chấm dứt lỗi syncEverHadError khóa oan Fanpage và gán nhầm #368 khi gặp lỗi không phải của Page (#352 mất ổ G:, Proxy, mạng, timeout, HTTP 5xx)",
+                      "Không gán nhầm nhãn RESTRICTED_368 cho Fanpage đang tạm dừng chống đăng trùng (INTERRUPTED_DURING_RETRY)",
+                      "Tự động gỡ khóa oan và khôi phục bài tạm hoãn (PAUSED_PAGE_ERROR) cho các Fanpage bị khóa nhầm từ bản cũ ngay khi mở bản mới",
+                      "Bảo toàn 100% khóa an toàn cho Fanpage thật sự bị hạn chế Facebook (#368/Unpublished), dữ liệu, Token, Proxy và Bản quyền"
                   ]
 }

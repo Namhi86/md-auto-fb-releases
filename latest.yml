@@ -1,8 +1,8 @@
-version: 3.2.4
+version: 3.2.5
 files:
-  - url: MD-AUTO-v3.2.4.exe
-    sha512: /gpTPq1+LX6dmJXcAN0TVtqa/0p0ipuZ2xgfP1Zc80X6QTCRND3XcffQ7pgNjP1a15MjtKBRR+MVpktJMcZ3dg==
-    size: 93688903
-path: MD-AUTO-v3.2.4.exe
-sha512: /gpTPq1+LX6dmJXcAN0TVtqa/0p0ipuZ2xgfP1Zc80X6QTCRND3XcffQ7pgNjP1a15MjtKBRR+MVpktJMcZ3dg==
-releaseDate: '2026-11-28T15:25:09.808Z'
+  - url: MD-AUTO-v3.2.5.exe
+    sha512: E7pdkEIsTdPJP8JH2nYidE5HpAJPwoH9X1Ixt7Nxqo8nFR0pd/RHe/7ToPh8cuorogfxnSsg8BVUtWbp0ftOqQ==
+    size: 93690220
+path: MD-AUTO-v3.2.5.exe
+sha512: E7pdkEIsTdPJP8JH2nYidE5HpAJPwoH9X1Ixt7Nxqo8nFR0pd/RHe/7ToPh8cuorogfxnSsg8BVUtWbp0ftOqQ==
+releaseDate: '2026-11-29T10:35:19.056Z'
